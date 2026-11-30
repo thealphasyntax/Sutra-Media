@@ -1,5 +1,7 @@
 # SUTRA — Spatial Workbench
 
+**Live Demo:** [sutra-media.vercel.app](https://sutra-media.vercel.app/)
+
 ![SUTRA Spatial Workbench Overview](public/og-image.png)
 
 > **One offline-first, zero-server spatial workspace unifying Kanban sprint boards, Qty × Rate cost sheets, pinned reference tabs, conditional automation rules, and live NPCI UPI split QRs.**
