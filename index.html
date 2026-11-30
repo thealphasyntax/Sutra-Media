@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#E64815" />
+    <meta name="application-name" content="SUTRA" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="SUTRA" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+
+    <title>SUTRA — Spatial Workbench for Boards, Cost Sheets, Tab Vault &amp; UPI Splits</title>
+    <meta
+      name="description"
+      content="Replace scattered docs, Kanban boards, spreadsheets, and browser tabs with one local-first spatial canvas. Wire tasks, Qty×Rate budgets, auto rules, and live UPI split QR codes offline."
+    />
+    <meta
+      name="keywords"
+      content="SUTRA, spatial workspace, local-first productivity, offline Kanban board, budget cost sheet, tab manager, bill splitter, UPI split QR, PWA workbench, no sign-up workspace"
+    />
+    <meta name="author" content="SUTRA Workbench" />
+
+    <!-- Open Graph / LinkedIn / WhatsApp / Discord -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SUTRA" />
+    <meta property="og:locale" content="en_IN" />
+    <meta
+      property="og:title"
+      content="SUTRA — Plans, Budgets &amp; Rules Connected on One Spatial Canvas"
+    />
+    <meta
+      property="og:description"
+      content="Stop switching between 40 browser tabs. Connect Sprint Boards, Cost Sheets, Tab Vaults, Formula Calculators, and live UPI Split QRs in one zero-server workspace."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="SUTRA Spatial Workbench showing a Sprint Board and Cost Sheet wired into an Auto-Unlocked UPI Split output"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="SUTRA — All-in-One Spatial Workbench &amp; Live UPI Splits"
+    />
+    <meta
+      name="twitter:description"
+      content="One local-first spatial surface for Sprint Boards, Cost Sheets, Tab Vaults, Auto Rules, PNG Blueprints, and scannable UPI split QR codes."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (SoftwareApplication + FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "SUTRA",
+            "alternateName": "SUTRA Spatial Workbench",
+            "description": "Zero-server spatial workbench for connected work, cost sheets, pinned tabs, and UPI bill splits."
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "SUTRA",
+            "operatingSystem": "Web, Windows, macOS, Linux, Android, iOS",
+            "applicationCategory": "ProductivityApplication",
+            "applicationSubCategory": "ProjectManagement, Spreadsheet, FinancialPlanning",
+            "isAccessibleForFree": true,
+            "browserRequirements": "Requires a modern browser with JavaScript enabled",
+            "screenshot": "/og-image.png",
+            "featureList": [
+              "3-column Kanban Sprint Board with completion tracking",
+              "Multi-column Qty x Rate Cost Sheet with automatic rollups",
+              "Tab Vault for pinning and previewing external links in place",
+              "Deterministic DAG signal wiring with cycle prevention",
+              "Conditional Auto Rule gates for milestone payout releases",
+              "Scannable NPCI UPI Split QR generator with Open Amount toggle",
+              "Offline-first PWA storage, JSON backup, and 2x PNG blueprint export"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does SUTRA require sign-up or external cloud accounts?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Every workspace runs directly inside your browser and persists locally on your device. You can start planning immediately and back up boards as portable files or share links anytime."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does sharing work without storing user data on a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "When you generate a Share link, SUTRA compresses the workspace state—cards, values, checklists, and connections—into the URL itself alongside a scannable mobile QR code."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do UPI Split QR codes handle personal vs. merchant accounts?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "SUTRA generates standard UPI QR links pre-filled with the exact split amount. If a specific consumer UPI app restricts pre-filled amounts on personal handles, one click toggles Open Amount mode."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who is SUTRA designed for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Both structured teams and everyday planners. Engineering and operations teams use Surfaces, Auto Rules, and automated timers, while households and groups use linked budgets and split calculators without technical setup."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width:720px;margin:48px auto;padding:0 24px;font-family:sans-serif;line-height:1.6;">
+        <h1>SUTRA — Plans, budgets, and rules connected on one canvas.</h1>
+        <p>
+          SUTRA is a local-first spatial workbench unifying Kanban sprint boards, Cost Sheets,
+          Tab Vaults, notes, safe-math calculators, conditional approval rules, and live UPI split QR
+          payments—all offline without sign-up.
+        </p>
+        <p>Please enable JavaScript in your browser to launch the interactive workbench.</p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

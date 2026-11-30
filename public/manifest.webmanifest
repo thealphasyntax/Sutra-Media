@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "SUTRA — Spatial Workbench",
+  "short_name": "SUTRA",
+  "description": "Local-first spatial workbench unifying Kanban sprint boards, Qty×Rate cost sheets, pinned reference tabs, formula calculators, automation rules, and live UPI split QR codes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F1EC",
+  "theme_color": "#E64815",
+  "orientation": "any",
+  "categories": ["productivity", "finance", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
